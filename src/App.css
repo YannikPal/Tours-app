@@ -1,0 +1,129 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #f0f0f0;
+}
+
+.tour
+{
+    width:380px;
+    
+    //box-shadow: 0 8px 8px rgba(255, 255, 255, 0.4);
+    border-radius:10px;
+    margin-bottom:40px;
+    
+}
+
+.img-container
+{
+    position: relative;
+    display: inline-block;
+}
+
+.tour-price
+{
+    position:absolute;
+    top:0px;
+    right:0px;
+    background-color: #10b981;
+    color:#fff;
+    padding:6px 12px;
+}
+
+.tour .img-container img
+{
+    width:380px;
+    object-fit: cover;
+    height:250px;
+}
+
+.tour-info
+{
+    background-color: #fff;
+    padding:16px;
+}
+
+.tour-info h4
+{
+    color:#0f172a;
+    font-size:24px;
+    margin-bottom:8px;
+    letter-spacing:0.5px;
+    text-align: center;
+}
+
+.tour-info p
+{
+    color:#64748b;
+    line-height:1.4;
+    font-size:16px;
+    text-align: left;
+    padding:10px;
+    
+}
+
+.delete-btn
+{
+    display: block;
+    width:100%;
+    padding:6px 0;
+    border-color:#34d399;
+    border-width:1px;
+    background-color: #fff;
+    color:#34d399;
+    border-radius:2px;
+}
+
+.delete-btn:hover
+{
+    background-color: #34d399;
+    color:#fff;
+    cursor: pointer;
+    border-radius:2px;
+
+}
+
+.read-link
+{
+    color:#34d399;
+    cursor: pointer;
+    font-weight:bold;
+    text-decoration: none;
+}
+
+.disp-tours
+{
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+    gap:35px;
+}
+
+.container
+{
+    max-width:1200px;
+    margin:40px auto;
+    padding:0 20px;
+}
+
+.tour-header
+{
+    text-align: center;
+    margin-bottom:0px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color:#0f172a;
+    font-size:32px;
+    font-style: italic;
+}
+
+.underline
+{
+    width:80px;
+    height:5px;
+    display: block;
+    background-color: green;
+    margin-bottom:40px;
+    margin:5px auto 40px auto;
+}
